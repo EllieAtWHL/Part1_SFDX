@@ -53,7 +53,7 @@ public with sharing class WeekThreeClassExercises {
             canCheckOut = false;
         }
         //when you run this code, you will see the following debugging statement in the console
-        System.debug('CanCheckOut after Items A & B :' + canCheckOut);
+        System.debug('CanCheckOut after Items A & B: ' + canCheckOut);
 
         //Ok, looks like we don't have enough yet, but what if the customer adds item c?
         currentCartValue += itemCValue;
@@ -65,7 +65,7 @@ public with sharing class WeekThreeClassExercises {
             canCheckOut = false;
         }
 
-        System.debug('CanCheckOut after Items A & B &C :' + canCheckOut);
+        System.debug('CanCheckOut after Items A & B & C: ' + canCheckOut);
 
         //Let's execute this code and look at the debugging statements from above
 
@@ -80,7 +80,7 @@ public with sharing class WeekThreeClassExercises {
 
         //Let's look at how we can iterate, or loop through this list and inspect or interact with each of the opportunities
         for (Opportunity o : tenOpenOpps) {
-            System.debug('Opp in our loop : ' + o.Name);
+            System.debug('Opp in our loop: ' + o.Name);
         }
 
     }
